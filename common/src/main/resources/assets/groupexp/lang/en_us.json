@@ -1,0 +1,10 @@
+{
+  "commands.groupexp.groupcreate.success": "Created group '%s'.",
+  "commands.groupexp.groupdelete.success": "Deleted group '%s' (%s member(s) removed).",
+  "commands.groupexp.groupjoin.success": "Added %s to group '%s'.",
+  "commands.groupexp.groupleave.success": "Removed %s from group '%s' (%s member(s) remain).",
+  "commands.groupexp.groupleave.success_empty": "Removed %s from group '%s'; the group is now empty.",
+  "commands.groupexp.groupexpclient.effects.enabled": "Group effects are now shown.",
+  "commands.groupexp.groupexpclient.effects.disabled": "Group effects are now hidden.",
+  "commands.groupexp.groupexpclient.effects.error": "Failed to save group effects preference: %s"
+}

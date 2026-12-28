@@ -4,9 +4,13 @@
   "version": "${version}",
   "name": "ScryHat Parties",
   "entrypoints": {
-    "main": ["com.scryhat.parties.PartiesFabric"]
+    "main": ["com.groupexp.GroupExperienceFabric"],
+    "client": ["com.groupexp.GroupExperienceFabricClient"]
   },
+  "mixins": ["groupexp.mixins.json"],
+  "breaks": { "groupexp": "*" },
   "depends": {
+    "fabric-api": ">=0.156.0",
     "fabricloader": ">=0.20.1",
     "minecraft": "26.2",
     "java": ">=25"

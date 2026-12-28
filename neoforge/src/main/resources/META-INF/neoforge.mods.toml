@@ -9,6 +9,11 @@ displayName="ScryHat Parties"
 description="Minecraft mod for player parties."
 
 [[dependencies.scryhat_parties]]
+modId="groupexp"
+type="incompatible"
+reason="Parties already provides Group Experience."
+
+[[dependencies.scryhat_parties]]
 modId="neoforge"
 type="required"
 versionRange="[26.2.0.95,26.3)"

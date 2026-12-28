@@ -4,6 +4,7 @@ plugins {
 
 neoForge {
     version = '26.2.0.95'
+    addModdingDependenciesTo(sourceSets.test)
     mods {
         scryhat_parties { sourceSet sourceSets.main }
     }
