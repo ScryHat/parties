@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="scryhat_parties"
+version="${version}"
+displayName="ScryHat Parties"
+description="Minecraft mod for player parties."
+
+[[dependencies.scryhat_parties]]
+modId="neoforge"
+type="required"
+versionRange="[26.2.0.95,26.3)"
+
+[[dependencies.scryhat_parties]]
+modId="minecraft"
+type="required"
+versionRange="[26.2]"
