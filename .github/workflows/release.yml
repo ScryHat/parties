@@ -1,0 +1,16 @@
+name: Release
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/build.yml
+  publish:
+    needs: checks
+    permissions:
+      contents: write
+    uses: ScryHat/scryhat-mc-mods/.github/workflows/publish-mod.yml@a2a37050120c1d9899409e52a5f5f55d3695a6cb

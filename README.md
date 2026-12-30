@@ -24,5 +24,19 @@ With JDK 25 installed, run `./gradlew :fabric:build :neoforge:build`
 (`gradlew.bat :fabric:build :neoforge:build` on Windows). Use the JAR for
 your loader from `fabric/build/libs/` or `neoforge/build/libs/`, not both.
 
+## Releases
+
+Parties is unpublished. Branch and pull request builds are read-only. On pushes
+to `main`, the same Java 25 build and tests must pass for both Fabric and
+NeoForge before the shared ScryHat publisher runs.
+
+Only an intentional root `release.json` requests publication. Leave it absent
+for ordinary changes. For a release, include exactly `version`, `channel` and
+a plain-text `changelog`. Use `x.y.z` for `stable` or `x.y.z-beta.N` for `beta`.
+In the same change, set the subprojects' `version` in the root `build.gradle`
+to match `release.json` exactly. Both JAR descriptors must contain that version;
+the publisher does not inject it. Neither a version change alone nor a tag
+publishes a mod.
+
 Group Experience code and tests retain their [MIT notice](LICENSE-group-exp),
 also included in each JAR. Other code remains all rights reserved.
